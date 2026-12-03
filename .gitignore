@@ -1,0 +1,6 @@
+*.dll
+*.exe
+*.addon32
+*.addon64
+*.zip
+MStarPatch.cs
