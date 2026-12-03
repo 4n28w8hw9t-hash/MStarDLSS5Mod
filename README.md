@@ -25,15 +25,15 @@
 ## Настройки
 
 - `files/Binaries/ReShade.ini`, `ReShadePreset.ini` — ReShade и набор эффектов (меню — клавиша Home)
-- `files/Binaries/dgVoodoo.conf` — dgVoodoo2 (перевод игры с DirectX 9 на DirectX 11)
+- `files/Binaries/dgVoodoo.conf` — dgVoodoo2 (переводит игру с DirectX 9 на современный DirectX)
 - `files/Binaries/dlss5-feed.cfg` — DLSS5 Feeder
-- `files/Binaries/host64/OptiScaler.ini`, `host64/ReShade.ini` — OptiScaler и ReShade в 64-битном помощнике
+- `files/Binaries/host64/OptiScaler.ini`, `host64/ReShade.ini` — настройки 64-битного помощника, который запускает DLSS
 
 ## Чужие компоненты в архиве мода
 
-- [ReShade](https://reshade.me/) — `dxgi.dll` и `host64/winmm.dll`
-- [dgVoodoo2](https://dege.freeweb.hu/) — `d3d9.dll`, `dgVoodooCpl.exe`
-- [OptiScaler](https://github.com/optiscaler/OptiScaler)
+- [ReShade](https://reshade.me/) 6.8.0 — `dxgi.dll`
+- [dgVoodoo2](https://dege.freeweb.hu/) 2.87.6 — `d3d9.dll`, `dgVoodooCpl.exe`
+- [OptiScaler](https://github.com/optiscaler/OptiScaler) — `host64/winmm.dll`
 - DLSS5 Feeder — `dlss5-feed.addon32`, `host64/dlss5-feed-host64.exe`
-- NVIDIA DLSS — `host64/nvngx_dlss.dll`, `host64/nvngx_dlssnr.dll`
+- NVIDIA DLSS — `host64/nvngx_dlss.dll`, `host64/nvngx_dlssnr.dll`, `host64/nvngx.dll_dlssnr.dll`
 - Шейдеры ReShade: qUINT, MartysMods, SweetFX, lumenite и другие (`reshade-shaders`)
